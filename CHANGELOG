@@ -1,0 +1,24 @@
+## 0.1.0（2025-04-08）
+### 支持API
+- cj_libbpf_major_version
+- cj_libbpf_minor_version
+- cj_libbpf_version_string
+- cj_bpf_object__open
+- cj_bpf_object__load
+- cj_bpf_object__find_program_by_name
+- cj_bpf_object__find_map_by_name
+- cj_bpf_program__fd
+- cj_bpf_xdp_attach
+- cj_bpf_xdp_detach
+
+
+## 0.2.0（2025-04-09）
+### 新增API
+- cj_bpf_object__close
+- cj_bpf_map__update_elem
+- cj_bpf_map__lookup_elem
+- cj_bpf_map__delete_elem
+- cj_bpf_map__get_next_key
+
+### 修复问题
+- 修复了一些内存泄漏问题

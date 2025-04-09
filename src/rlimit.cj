@@ -14,6 +14,10 @@ public func cj_setrlimit(resource: UInt32, rlim: rlimit): Int32 {
     let SIZE_OF_RLIMIT: UIntNative = 16
     let ptr1 = unsafe { malloc(SIZE_OF_RLIMIT) }
     let prlimit = CPointer<rlimit>(ptr1)
-    unsafe {prlimit.write(rlim)}
-    return unsafe { setrlimit(resource, prlimit) }
+    return unsafe {
+        prlimit.write(rlim)
+        let ret = setrlimit(resource, prlimit)
+        free(ptr1)
+        ret
+    }
 }
