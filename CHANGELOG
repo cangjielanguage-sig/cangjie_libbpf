@@ -22,3 +22,13 @@
 
 ### 修复问题
 - 修复了一些内存泄漏问题
+
+
+## 0.3.0（2025-04-10）
+### 新增API
+- cj_bpf_program__attach
+- cj_bpf_program__attach_uprobe_opts
+- cj_bpf_link__destroy
+
+### 特性
+- 代码结构重构

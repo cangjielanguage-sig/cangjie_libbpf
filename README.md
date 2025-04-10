@@ -27,3 +27,13 @@ cangjie libbpf bindings
 * cj_bpf_program__attach_uprobe_opts
 
 * cj_bpf_link__destroy
+
+## Example
+
+XDP
+
+https://gitcode.com/hevienz/cangjie_libbpf_xdp_example
+
+Uprobe
+
+https://gitcode.com/hevienz/cangjie_libbpf_uprobe_example
