@@ -1,0 +1,41 @@
+package cangjie_libbpf
+
+
+@C
+public struct bpf_uprobe_opts {
+    public var sz: UIntNative = sizeOf<bpf_uprobe_opts>()
+    public var ref_ctr_offset: UIntNative = 0
+    public var bpf_cookie: UInt64 = 0
+    public var retprobe: Bool = false
+    public var func_name: CString = EMPTY_STRING
+    public var attach_mode: UInt8 = 0
+}
+
+
+foreign func bpf_program__fd(prog: VoidPointer): Int32
+foreign func bpf_program__attach(prog: VoidPointer): VoidPointer
+foreign func bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, binary_path: CString, 
+    func_offset: UIntNative, opts: CPointer<bpf_uprobe_opts>): VoidPointer
+
+
+public func cj_bpf_program__fd(prog: VoidPointer): Int32 {
+    return unsafe { bpf_program__fd(prog) }
+}
+
+public func cj_bpf_program__attach(prog: VoidPointer): VoidPointer {
+    return unsafe { bpf_program__attach(prog) }
+}
+
+public func cj_bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, binary_path: String, func_offset: UIntNative, opts: bpf_uprobe_opts): VoidPointer {
+    let SIZE_OF_BPF_UPROBE_OPTS: UIntNative = sizeOf<bpf_uprobe_opts>()
+    let ptr1 = unsafe { malloc(SIZE_OF_BPF_UPROBE_OPTS) }
+    let p_opts = CPointer<bpf_uprobe_opts>(ptr1)
+    return unsafe {
+        p_opts.write(opts)
+        var p = LibC.mallocCString(binary_path)
+        var ret = bpf_program__attach_uprobe_opts(prog, pid, p, func_offset, p_opts)
+        LibC.free(p)
+        free(ptr1)
+        ret
+    }
+}

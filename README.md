@@ -7,15 +7,23 @@ cangjie libbpf bindings
 * cj_libbpf_major_version
 * cj_libbpf_minor_version
 * cj_libbpf_version_string
+
 * cj_bpf_object__open
 * cj_bpf_object__close
 * cj_bpf_object__load
 * cj_bpf_object__find_program_by_name
 * cj_bpf_object__find_map_by_name
-* cj_bpf_program__fd
+
 * cj_bpf_xdp_attach
 * cj_bpf_xdp_detach
+
 * cj_bpf_map__update_elem
 * cj_bpf_map__lookup_elem
 * cj_bpf_map__delete_elem
 * cj_bpf_map__get_next_key
+
+* cj_bpf_program__fd
+* cj_bpf_program__attach
+* cj_bpf_program__attach_uprobe_opts
+
+* cj_bpf_link__destroy
