@@ -42,3 +42,12 @@ https://gitcode.com/hevienz/cangjie_libbpf_xdp_example
 Uprobe
 
 https://gitcode.com/hevienz/cangjie_libbpf_uprobe_example
+
+TC
+
+https://gitcode.com/hevienz/cangjie_libbpf_tc_example
+
+Kprobe
+
+https://gitcode.com/hevienz/cangjie_libbpf_kprobe_example
+
