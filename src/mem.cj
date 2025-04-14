@@ -1,5 +1,6 @@
 package cangjie_libbpf
 
-foreign func malloc(size: UIntNative): CPointer<Int8>
-foreign func free(ptr: CPointer<Int8>): Unit
+foreign func malloc(size: UIntNative): VoidPointer
+foreign func free(ptr: VoidPointer): Unit
 
+foreign func memset(ptr: VoidPointer, value: Int32, num: UIntNative): VoidPointer

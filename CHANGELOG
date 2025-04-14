@@ -32,3 +32,10 @@
 
 ### 特性
 - 代码结构重构
+
+## 0.4.0（2025-04-14）
+### 新增API
+* cj_bpf_tc_hook_create
+* cj_bpf_tc_hook_destroy
+* cj_bpf_tc_attach
+* cj_bpf_tc_detach

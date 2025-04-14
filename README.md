@@ -28,6 +28,11 @@ cangjie libbpf bindings
 
 * cj_bpf_link__destroy
 
+* cj_bpf_tc_hook_create
+* cj_bpf_tc_hook_destroy
+* cj_bpf_tc_attach
+* cj_bpf_tc_detach
+
 ## Example
 
 XDP
