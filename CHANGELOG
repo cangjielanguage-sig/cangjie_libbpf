@@ -39,3 +39,8 @@
 * cj_bpf_tc_hook_destroy
 * cj_bpf_tc_attach
 * cj_bpf_tc_detach
+
+## 0.4.1（2025-04-14）
+### 修复问题
+* 修复 cj_bpf_program__attach_uprobe_opts 函数
+
