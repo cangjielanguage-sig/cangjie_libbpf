@@ -29,9 +29,11 @@ public func cj_bpf_program__attach(prog: VoidPointer): VoidPointer {
 public func cj_bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, binary_path: String, func_offset: UIntNative, opts: bpf_uprobe_opts): VoidPointer {
     let SIZE_OF_BPF_UPROBE_OPTS: UIntNative = sizeOf<bpf_uprobe_opts>()
     let ptr1 = unsafe { malloc(SIZE_OF_BPF_UPROBE_OPTS) }
+    unsafe { memset(ptr1, 0, SIZE_OF_BPF_UPROBE_OPTS) }
     let p_opts = CPointer<bpf_uprobe_opts>(ptr1)
     return unsafe {
         p_opts.write(opts)
+        memset(ptr1 + 41, 0, 7)
         var p = LibC.mallocCString(binary_path)
         var ret = bpf_program__attach_uprobe_opts(prog, pid, p, func_offset, p_opts)
         LibC.free(p)
