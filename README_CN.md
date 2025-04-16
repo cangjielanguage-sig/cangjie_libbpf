@@ -77,4 +77,4 @@ https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
 
 ## 交流群
 
-![](./qrcode.jpg)
+<img src="./qrcode.jpg" width="300">
