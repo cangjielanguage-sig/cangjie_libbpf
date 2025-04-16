@@ -16,6 +16,8 @@ foreign func bpf_program__fd(prog: VoidPointer): Int32
 foreign func bpf_program__attach(prog: VoidPointer): VoidPointer
 foreign func bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, binary_path: CString, 
     func_offset: UIntNative, opts: CPointer<bpf_uprobe_opts>): VoidPointer
+foreign func bpf_program__pin(prog: VoidPointer, path: CString): Int32
+foreign func bpf_program__unpin(prog: VoidPointer, path: CString): Int32
 
 
 public func cj_bpf_program__fd(prog: VoidPointer): Int32 {
@@ -38,6 +40,24 @@ public func cj_bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, bi
         var ret = bpf_program__attach_uprobe_opts(prog, pid, p, func_offset, p_opts)
         LibC.free(p)
         free(ptr1)
+        ret
+    }
+}
+
+public func cj_bpf_program__pin(prog: VoidPointer, path: String): Int32 {
+    return unsafe {
+        var p = LibC.mallocCString(path)
+        var ret = bpf_program__pin(prog, p)
+        LibC.free(p)
+        ret
+    }
+}
+
+public func cj_bpf_program__unpin(prog: VoidPointer, path: String): Int32 {
+    return unsafe {
+        var p = LibC.mallocCString(path)
+        var ret = bpf_program__unpin(prog, p)
+        LibC.free(p)
         ret
     }
 }

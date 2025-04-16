@@ -13,6 +13,15 @@ cangjie libbpf bindings
 * cj_bpf_object__load
 * cj_bpf_object__find_program_by_name
 * cj_bpf_object__find_map_by_name
+* cj_bpf_object__pin_maps
+* cj_bpf_object__unpin_maps
+* cj_bpf_object__pin_programs
+* cj_bpf_object__unpin_programs
+* cj_bpf_object__pin
+* cj_bpf_object__unpin
+
+* cj_bpf_obj_pin
+* bpf_obj_pin_opts
 
 * cj_bpf_xdp_attach
 * cj_bpf_xdp_detach
@@ -21,12 +30,22 @@ cangjie libbpf bindings
 * cj_bpf_map__lookup_elem
 * cj_bpf_map__delete_elem
 * cj_bpf_map__get_next_key
+* cj_bpf_map__set_pin_path
+* cj_bpf_map__pin_path
+* cj_bpf_map__is_pinned
+* cj_bpf_map__pin
+* cj_bpf_map__unpin
 
 * cj_bpf_program__fd
 * cj_bpf_program__attach
 * cj_bpf_program__attach_uprobe_opts
+* cj_bpf_program__pin
+* cj_bpf_program__unpin
 
 * cj_bpf_link__destroy
+* cj_bpf_link__pin_path
+* cj_bpf_link__pin
+* cj_bpf_link__unpin
 
 * cj_bpf_tc_hook_create
 * cj_bpf_tc_hook_destroy
@@ -51,3 +70,6 @@ Kprobe
 
 https://gitcode.com/hevienz/cangjie_libbpf_kprobe_example
 
+Tracepoint
+
+https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
