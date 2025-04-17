@@ -57,6 +57,9 @@
 * cj_perf_buffer__free
 * cj_perf_buffer__poll
 
+* cj_ring_buffer__new
+* cj_ring_buffer__free
+* cj_ring_buffer__poll
 
 ## 示例
 
