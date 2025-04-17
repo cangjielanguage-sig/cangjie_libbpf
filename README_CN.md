@@ -35,6 +35,7 @@
 * cj_bpf_map__is_pinned
 * cj_bpf_map__pin
 * cj_bpf_map__unpin
+* cj_bpf_map__fd
 
 * cj_bpf_program__fd
 * cj_bpf_program__attach
@@ -51,6 +52,11 @@
 * cj_bpf_tc_hook_destroy
 * cj_bpf_tc_attach
 * cj_bpf_tc_detach
+
+* cj_perf_buffer__new
+* cj_perf_buffer__free
+* cj_perf_buffer__poll
+
 
 ## 示例
 
@@ -74,7 +80,13 @@ Tracepoint
 
 https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
 
+## 相关项目
+
+pysonar4cj
+
+https://gitcode.com/hevienz/pysonar4cj
+
 
 ## 交流群
 
-<img src="./qrcode.jpg" width="300">
+<img src="./qrcode.png" width="300">

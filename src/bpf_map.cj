@@ -12,6 +12,8 @@ foreign func bpf_map__is_pinned(map: VoidPointer): Bool
 foreign func bpf_map__pin(map: VoidPointer, path: CString): Int32
 foreign func bpf_map__unpin(map: VoidPointer, path: CString): Int32
 
+foreign func bpf_map__fd(map: VoidPointer): Int32
+
 
 public func cj_bpf_map__update_elem(map: VoidPointer, key: VoidPointer, key_sz: UIntNative, value: VoidPointer, value_sz: UIntNative, flags: UInt64): Int32 {
     return unsafe { bpf_map__update_elem(map, key, key_sz, value, value_sz, flags) }
@@ -64,4 +66,8 @@ public func cj_bpf_map__unpin(map: VoidPointer, path: String): Int32 {
         LibC.free(p)
         ret
     }
+}
+
+public func cj_bpf_map__fd(map: VoidPointer): Int32 {
+    return unsafe { bpf_map__fd(map) }
 }

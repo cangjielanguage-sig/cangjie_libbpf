@@ -35,6 +35,7 @@ cangjie libbpf bindings
 * cj_bpf_map__is_pinned
 * cj_bpf_map__pin
 * cj_bpf_map__unpin
+* cj_bpf_map__fd
 
 * cj_bpf_program__fd
 * cj_bpf_program__attach
@@ -51,6 +52,10 @@ cangjie libbpf bindings
 * cj_bpf_tc_hook_destroy
 * cj_bpf_tc_attach
 * cj_bpf_tc_detach
+
+* cj_perf_buffer__new
+* cj_perf_buffer__free
+* cj_perf_buffer__poll
 
 ## Example
 
@@ -73,3 +78,10 @@ https://gitcode.com/hevienz/cangjie_libbpf_kprobe_example
 Tracepoint
 
 https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
+
+## Related Projects
+
+pysonar4cj
+
+https://gitcode.com/hevienz/pysonar4cj
+

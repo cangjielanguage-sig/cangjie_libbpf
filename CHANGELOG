@@ -62,3 +62,11 @@
 * cj_bpf_link__pin_path
 * cj_bpf_link__pin
 * cj_bpf_link__unpin
+
+## 0.6.0（2025-04-17）
+### 新增API
+* cj_bpf_map__fd
+* cj_perf_buffer__new
+* cj_perf_buffer__free
+* cj_perf_buffer__poll
+
