@@ -21,7 +21,7 @@
 * cj_bpf_object__unpin
 
 * cj_bpf_obj_pin
-* bpf_obj_pin_opts
+* cj_bpf_obj_pin_opts
 
 * cj_bpf_xdp_attach
 * cj_bpf_xdp_detach
@@ -41,6 +41,7 @@
 * cj_bpf_program__attach
 * cj_bpf_program__attach_uprobe_opts
 * cj_bpf_program__attach_usdt
+* cj_bpf_program__attach_cgroup
 * cj_bpf_program__pin
 * cj_bpf_program__unpin
 
@@ -87,6 +88,10 @@ https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
 USDT
 
 https://gitcode.com/hevienz/cangjie_libbpf_usdt_example
+
+CGroup SKB
+
+https://gitcode.com/hevienz/cangjie_libbpf_cgroup_skb_example
 
 ## 相关项目
 

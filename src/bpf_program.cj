@@ -24,6 +24,9 @@ foreign func bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, bina
     func_offset: UIntNative, opts: CPointer<bpf_uprobe_opts>): VoidPointer
 foreign func bpf_program__attach_usdt(prog: VoidPointer, pid: Int32, binary_path: CString, 
     usdt_provider: CString, usdt_name: CString, opts: CPointer<bpf_usdt_opts>): VoidPointer
+
+foreign func bpf_program__attach_cgroup(prog: VoidPointer, cgroup_fd: Int32): VoidPointer
+
 foreign func bpf_program__pin(prog: VoidPointer, path: CString): Int32
 foreign func bpf_program__unpin(prog: VoidPointer, path: CString): Int32
 
@@ -69,6 +72,10 @@ public func cj_bpf_program__attach_usdt(prog: VoidPointer, pid: Int32, binary_pa
         free(ptr1)
         ret
     }
+}
+
+public func cj_bpf_program__attach_cgroup(prog: VoidPointer, cgroup_fd: Int32): VoidPointer {
+    return unsafe { bpf_program__attach_cgroup(prog, cgroup_fd) }
 }
 
 public func cj_bpf_program__pin(prog: VoidPointer, path: String): Int32 {
