@@ -40,6 +40,7 @@ cangjie libbpf bindings
 * cj_bpf_program__fd
 * cj_bpf_program__attach
 * cj_bpf_program__attach_uprobe_opts
+* cj_bpf_program__attach_usdt
 * cj_bpf_program__pin
 * cj_bpf_program__unpin
 
@@ -82,6 +83,10 @@ https://gitcode.com/hevienz/cangjie_libbpf_kprobe_example
 Tracepoint
 
 https://gitcode.com/hevienz/cangjie_libbpf_tracepoint_example
+
+USDT
+
+https://gitcode.com/hevienz/cangjie_libbpf_usdt_example
 
 ## Related Projects
 

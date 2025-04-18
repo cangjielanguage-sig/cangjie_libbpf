@@ -77,3 +77,6 @@
 * cj_ring_buffer__free
 * cj_ring_buffer__poll
 
+## 0.8.0（2025-04-18）
+### 新增API
+* cj_bpf_program__attach_usdt
