@@ -46,7 +46,7 @@ public func cj_bpf_program__attach_uprobe_opts(prog: VoidPointer, pid: Int32, bi
     let p_opts = CPointer<bpf_uprobe_opts>(ptr1)
     return unsafe {
         p_opts.write(opts)
-        memset(ptr1 + 41, 0, 7)
+        // memset(ptr1 + 41, 0, 7)
         var p = LibC.mallocCString(binary_path)
         var ret = bpf_program__attach_uprobe_opts(prog, pid, p, func_offset, p_opts)
         LibC.free(p)

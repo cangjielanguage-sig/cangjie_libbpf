@@ -1,7 +1,7 @@
 [dependencies]
 
 [package]
-  cjc-version = "0.53.18"
+  cjc-version = "1.0.1"
   compile-option = ""
   description = "cangjie libbpf bindings"
   link-option = "-L /usr/lib/x86_64-linux-gnu -l bpf"
@@ -9,5 +9,5 @@
   output-type = "dynamic"
   src-dir = ""
   target-dir = ""
-  version = "0.1.0"
+  version = "0.9.1"
   package-configuration = {}

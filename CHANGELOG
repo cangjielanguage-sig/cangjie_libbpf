@@ -82,7 +82,12 @@
 * cj_bpf_program__attach_usdt
 
 
-## 0.8.0（2025-04-19）
+## 0.9.0（2025-04-19）
 ### 新增API
 * cj_bpf_program__attach_cgroup
 
+
+## 0.9.1（2025-09-16）
+### 更新
+
+适配 仓颉1.0.1
